@@ -1,0 +1,66 @@
+묶음	파일	글
+mainmenu	new_ma_pu_chr_ji	크로니클 모드
+mainmenu	new_ma_pu_gat_ji	개더링 모드
+mainmenu	new_ma_pu_gtg_ji	거라지 튠즈 갤러리
+mainmenu	new_ma_pu_onl_ji	온라인 모드
+mainmenu	new_ma_pu_opti_ji	옵션
+mainmenu	new_ma_pu_qui_ji	퀵 배틀
+mainmenu	new_ma_pu_save_ji	저장/불러오기
+mainmenu	new_ma_pu_stadio_ji	리플레이 스튜디오
+mainmenu	new_ma_pu_tim_ji	타임 어택
+pause	pse_cancel	취소
+pause	pse_cancel_actv	취소
+pause	pse_exit	나가기
+pause	pse_exit_actv	나가기
+pause	pse_replay	리플레이
+pause	pse_replay_actv	리플레이
+pause	pse_retry	다시 하기
+pause	pse_retry_actv	다시 하기
+pause	pse_save_replay	리플레이 저장
+pause	pse_save_replay_actv	리플레이 저장
+pause	r_pse_save_ghost	고스트 카 저장
+pause	r_pse_save_ghost_actv	고스트 카 저장
+startmenu	ope_loadgame	불러오기
+startmenu	ope_newgame	새 게임
+quickbattle	new_cose_ji_lap	랩
+quickbattle	new_cose_ji_team	팀
+quickbattle	new_nan_ji_cpu	CPU 레이스
+quickbattle	new_nan_ji_dua	2인 레이스
+quickbattle	new_nan_ji_for	4인 레이스
+quickbattle	new_nan_ji_sin	싱글 레이스
+quickbattle	new_nan_ji_tri	3인 레이스
+quickbattle	qui_car_cpu_ji	CPU 차
+quickbattle	qui_wait_ji	잠시만 기다려 주세요
+menucommon	a_cs_setu_camera	카메라 바꾸기
+menucommon	a_cs_setu_car	차 바꾸기
+menucommon	a_cs_setu_color	색 바꾸기
+menucommon	eki_ji_waku_exit	나가기
+menucommon	eki_ji_waku_ghostcar	고스트 카
+menucommon	eki_ji_waku_replay	리플레이
+menucommon	eki_ji_waku_retry	다시 하기
+menucommon	eki_ji_waku_sasve_ghost	고스트 저장
+menucommon	eki_ji_waku_save_replay	리플레이 저장
+menucommon	menucommon_ji_exit	나가기
+menucommon	new_setu_evelist	이벤트 레이스 목록
+menucommon	new_setu_ji_camera	카메라 바꾸기
+menucommon	new_setu_ji_gallery	갤러리
+menucommon	new_setu_ji_main	메인 화면
+menucommon	new_setu_ji_ok	확인
+menucommon	new_setu_ji_photo	사진 바꾸기
+menucommon	new_setu_ji_photo_mode	사진 모드
+menucommon	new_setu_ji_ti_co_off	시간 표시 끔
+menucommon	new_setu_ji_ti_co_on	시간 표시 켬
+menucommon	nowloading_u	불러오는 중
+menucommon	pho_setu_cancel	취소
+menucommon	pho_setu_dicide	결정
+menucommon	pho_setu_exit	나가기
+segagt01	new_segt_ji_car	카 숍
+segagt01	new_segt_ji_eve	이벤트 레이스
+segagt01	new_segt_ji_exit	나가기
+segagt01	new_segt_ji_myg	내 차고
+segagt01	new_segt_ji_off	공식전
+segagt01	new_segt_ji_par	파츠 숍
+segagt01	new_segt_ji_save	저장/불러오기
+segagt01	new_segt_ji_use	중고 파츠 숍
+carselect	new_cm_ji_lig	라이트|튜닝
+carselect	new_cm_ji_nom	노멀
